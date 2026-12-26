@@ -32,7 +32,7 @@ set $menu $rofi_cmd -show combi -combi-modes drun#run -modes combi
 #
 # Default wallpaper (more resolutions are available in /usr/share/backgrounds/sway/)
 # Requires: desktop-backgrounds-compat, swaybg, jxl-pixbuf-loader
-output * bg /usr/share/backgrounds/default.jxl fill
+# output * bg /usr/share/backgrounds/default.jxl fill
 #
 # Example configuration:
 #
@@ -232,7 +232,7 @@ output DP-1 mode 1920x1080@180Hz
 output HDMI-A-1 mode 1920x1080@180Hz
 
 # Set wallpaper
-output * bg ~/Downloads/polyscape_pillars_2.png fill
+output * bg /home/ian/Pictures/Wallpapers/nord-arctic-fox.png fill
 
 # Map caps to escape
 input "type:keyboard" {
@@ -263,7 +263,7 @@ bindsym $mod+p exec grim -g "$(slurp)" ~/Pictures/Screenshots/screenshot_$(date 
 bindsym $mod+Shift+p exec grim - | wl-copy
 
 # Night light
-exec_always "pkill wlsunset; sleep 1 && wlsunset -S 06:30 -s 18:00 -t 4800 -T 6500"
+exec_always "pkill wlsunset; sleep 1 && wlsunset -S 06:30 -s 18:00 -t 6000 -T 6500"
 
 # Lock and suspend immediately (swayidle handles locking via before-sleep)
 bindsym $mod+Shift+Delete exec systemctl suspend
